@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Personal banking data
+UserDetails.csv
+TransactionHistory.csv
+
+# Secrets
+.env
+
+# Editor files
+.vscode/
+.idea/
